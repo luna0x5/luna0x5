@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D,1a0033&height=120&section=header&text=Hajar%20Moukit&fontSize=40&fontColor=9B59B6&animation=twinkling&fontAlignY=50&desc=Developer%20%7C%201337%20%2F%2042%20Network%20%7C%20AI%20Intern&descSize=16&descAlignY=75&descFontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0D0D0D,1a0033&height=120&section=header&text=Hajar%20Moukit&fontSize=40&fontColor=9B59B6&animation=twinkling&fontAlignY=50&desc=Developer%20%7C%201337%20%2F%2042%20Network%20%7C%20AI%20Engineer&descSize=16&descAlignY=75&descFontColor=ffffff" />
 </p>
 
 ---
@@ -8,7 +8,7 @@
 ### who am i
 
 - 🧠 Developer trained at **1337 (42 Network)** — systems, algorithms, raw C
-- 🤖 AI Intern at **Jobop.co** — LLMs, pipelines, real problems
+- 🤖 AI Engineer at **Jobop.co** — LLMs, pipelines, real problems
 - 🎵 Music for focus. Anime for perspective. Philosophy for everything else.
 - 🎮 Gaming taught me systems thinking before code did
 - 🌌 Obsessed with how things work **under the hood** — in AI and in everything else
@@ -50,7 +50,7 @@
   <a href="https://www.linkedin.com/in/hajar-moukit">
     <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=9B59B6" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:hajarmoukit0x5@gmail.com">
     <img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=9B59B6" />
   </a>
 </p>
