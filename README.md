@@ -40,7 +40,7 @@
 ---
 
 ### 42 stats
-> 🎓 1337 — 42 Network | Level 11 | Commodore Coalition
+> 🎓 1337 — 42 Network | Level 13.84 | Commodore Coalition
 
 ---
 
